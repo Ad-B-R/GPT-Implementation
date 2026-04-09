@@ -8,6 +8,6 @@
     "num_layers": 4,      
     "dropout": 0.1,   
     "lr":3e-4,
-    "epochs": 3
-
+    "epochs": 10,
+    "vocab_size":50257
 }
